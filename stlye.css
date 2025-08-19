@@ -1,0 +1,14 @@
+
+
+
+div{
+    height: 300px;
+    width: 300px;
+    border: 1px groove black;
+    background:linear-gradient(yellow,black),url(images.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode:color-burn;
+    margin: 150px 450px 450px 650px;
+   
+}

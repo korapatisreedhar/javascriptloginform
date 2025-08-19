@@ -1,0 +1,84 @@
+.container{
+    width: 1400px;
+   height: 700px;
+    border: 2px solid black;
+    background-color: rgb(57, 56, 56);
+    border-radius: 25px;
+}
+.b{
+    width:300px;
+    height:300px;
+    border:1px solid white;
+    margin-left: 20px;
+    margin-top: 250px;
+    background-color: white;
+    border-radius: 5px;
+}
+.b img{
+    height: 200px;
+    width:280px;
+    position: relative;
+    left:10px;
+    top:10px;
+    border-radius: 10px;
+}
+.b h1{
+    position: relative;
+    left:90px;
+}
+.second{
+    width: 300px;
+    height: 400px;
+    border: 1px solid white;
+    background-color: white;
+    position: relative;
+    left: 350px;
+    bottom: 300px;
+   
+}
+.second img{
+    position: relative;
+    left: 10px;
+   bottom: 100px;
+   border-radius: 10px;
+}
+.second h1{
+    position: relative;
+    left:90px;
+    bottom: 100px;
+}
+.second p{
+    position: relative;
+    left:10px;
+    bottom: 100px;
+}
+.second button{
+    position: relative;
+    bottom: 100px;
+    left: 70px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    border:none;
+}
+.third{
+    width: 300px;
+    height: 300px;
+    border: 1px solid white;
+    position: relative;
+    left: 50%;
+    bottom: 100%;
+    background-color: white;
+}
+.third img{
+    height: 200px;
+    width:280px;
+    position: relative;
+    left:10px;
+    top:10px;
+    border-radius: 10px;
+}
+.third h1{
+    position: relative;
+        left:90px;
+    }

@@ -1,0 +1,130 @@
+body {
+    width: 1200px;
+    height: 600px;
+    border: 1px solid black;
+    overflow-x: hidden; /* hide scroll bar when moving */
+}
+
+.bus {
+    position: relative; /* required for animation */
+    animation: drive 10s linear 0s infinite normal forwards;
+}
+
+/* Bus animation keyframes */
+@keyframes drive {
+    0% { transform: translateX(-500px); }
+    100% { transform: translateX(1200px); }
+}
+
+.rectangel {
+    width: 500px;
+    height: 200px;
+    border: 2px solid gold;
+    margin-top: 200px;
+    margin-left: 400px;
+    background-color: gold;
+    border-radius: 15px 15px 0px 0px;
+}
+
+.squ {
+    width: 200px;
+    height: 100px;
+    border: 2px solid gold;
+    position: relative;
+    left: 850px;
+    bottom: 104px;
+    border-radius: 75px 75px 0px 0px;
+    background-color: gold;
+}
+
+.wh1 {
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 500px;
+    position: relative;
+    left: 430px;
+    bottom: 130px;
+    background-color: rgb(63, 62, 62);
+}
+
+.wh2 {
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    border-radius: 500px;
+    position: relative;
+    left: 890px;
+    bottom: 230px;
+    background-color: rgb(63, 62, 62);
+}
+
+.w1 {
+    width: 75px;
+    height: 75px;
+    border: 2px solid black;
+    position: relative;
+    left: 450px;
+    bottom: 495px;
+    background-color: rgb(211, 239, 242);
+    border-radius: 15px;
+}
+
+.w2 {
+    width: 75px;
+    height: 75px;
+    border: 2px solid black;
+    position: relative;
+    left: 550px;
+    bottom: 572px;
+    background-color: rgb(211, 239, 242);
+    border-radius: 15px;
+}
+
+.w3 {
+    width: 75px;
+    height: 75px;
+    border: 2px solid black;
+    position: relative;
+    left: 650px;
+    bottom: 650px;
+    background-color: rgb(211, 239, 242);
+    border-radius: 15px;
+}
+
+.d {
+    width: 75px;
+    height: 170px;
+    border: 2px solid black;
+    position: relative;
+    left: 770px;
+    bottom: 720px;
+    background-color: aquamarine;
+    border-radius: 15px;
+}
+
+.l1 {
+    width: 368px;
+    height: 5px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 820px;
+    left: 400px;
+    background-color: black;
+}
+
+.l2 {
+    width: 368px;
+    height: 5px;
+    border: 2px solid black;
+    position: relative;
+    bottom: 770px;
+    left: 400px;
+    background-color: black;
+}
+
+.t {
+    position: relative;
+    left: 530px;
+    bottom: 850px;
+}

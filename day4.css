@@ -1,0 +1,21 @@
+body{
+    background: black;
+}
+button{
+    background: transparent;
+    background-color:black;
+    border-color: hsl(0, 0%, 4%);
+    border: 10px solid #0ff;
+    box-shadow: 0px 0px 5px #0ff ,0px 0px 10px #0ff,0px 0px 20px#0ff;
+    margin-left: 35%;
+    margin-top: 25%;
+    padding: 15px 40px;
+    border-radius: 4px
+    5px;
+    color: white;
+    transition: 20s;
+}
+button:hover{
+ background-color: #0ff;
+ box-shadow: 0px 0px 10px#0ff ,0px 0px 20px #0ff,0px 0px 30px#0ff;
+}
